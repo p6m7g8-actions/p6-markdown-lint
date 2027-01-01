@@ -4,7 +4,8 @@
   - [Inputs](#inputs)
   - [Usage](#usage)
 
-Composite action that runs markdownlint on the Markdown files of the calling repository. A repo-committed `.markdownlint.*` config wins, otherwise a 120 column default is used.
+Composite action that runs markdownlint on the Markdown files of the calling repository.
+A repo-committed `.markdownlint.*` config wins, otherwise a 120 column default is used.
 
 ## Inputs
 
